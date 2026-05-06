@@ -1,0 +1,15 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Laravel
+/vendor/
+/node_modules/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
