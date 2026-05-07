@@ -410,7 +410,7 @@ class _EmployeeListContentState extends State<_EmployeeListContent> {
                 ),
                 Text(
                   label,
-                  style: TextStyle(
+                  style: const TextStyle(
                     fontSize: 10,
                     color: Colors.white60,
                     fontWeight: FontWeight.w500,

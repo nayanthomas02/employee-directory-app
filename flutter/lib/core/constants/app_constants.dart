@@ -7,7 +7,7 @@ class AppConstants {
     if (kIsWeb) {
       return 'http://127.0.0.1:8000/api';
     }
-    // Android emulator uses 10.0.2.2 to reach the host machine's localhost
+
     return 'http://10.10.2.98:8000/api';
   }
 

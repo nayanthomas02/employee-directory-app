@@ -8,7 +8,7 @@ import 'data/repositories/employee_repository_impl.dart';
 import 'domain/usecases/get_employees_usecase.dart';
 import 'presentation/bloc/employee_bloc.dart';
 import 'presentation/bloc/employee_event.dart';
-import 'presentation/pages/employee_list_page.dart';
+import 'presentation/pages/splash_page.dart';
 
 void main() {
   runApp(const EmployeeApp());
@@ -46,7 +46,7 @@ class EmployeeApp extends StatelessWidget {
             ),
           ),
         ),
-        home: const EmployeeListPage(),
+        home: const SplashPage(),
       ),
     );
   }

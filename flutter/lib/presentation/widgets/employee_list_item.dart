@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../../domain/entities/employee.dart';
+import 'employee_detail_dialog.dart';
 
 /// A single employee card widget.
 /// Wrapped in RepaintBoundary for list rendering performance.
@@ -14,7 +15,12 @@ class EmployeeListItem extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return RepaintBoundary(child: _EmployeeCard(employee: employee));
+    return RepaintBoundary(
+      child: GestureDetector(
+        onTap: () => showEmployeeDetailDialog(context, employee),
+        child: _EmployeeCard(employee: employee),
+      ),
+    );
   }
 }
 
